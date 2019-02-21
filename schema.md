@@ -57,3 +57,13 @@
 
 * `user_id` references `users`
 * `story_id` references `stories`
+
+## `follows`
+
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| follower_id     | integer       | not null, indexed, foreign key |
+| followed_id     | integer       | not null, indexed, foreign key |
+
+* `follwer_id` and `followed_id` reference `users`  
