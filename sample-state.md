@@ -20,13 +20,20 @@
       stories: {
           1: {
             id: 1,
-            title: "On Cannibals"
+            title: "On Cannibals",
+            authorId: 4,
+            likerIds: [20]
           }
       },
-      bookmarks: {},
-      likes: {},
-      comments: {},
-      userFollows: {}
+      bookmarks: {?},
+      likes: {?},
+      comments: {?},
+      userFollows: {
+          1: {
+            id: 1,
+            followerId: 20,
+            followedId: 4
+      }
     },
     ui: {
         loading: true/false
