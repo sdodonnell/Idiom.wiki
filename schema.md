@@ -20,6 +20,7 @@
 | body            | text          | not null              |
 | topic           | string        |                       |
 | user_id         | integer       | not null, foreign key |
+
 *`user_id` references `users`  
 
 ## `comments`
@@ -29,6 +30,7 @@
 | id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key |
 | story_id        | integer       | not null, indexed, foreign key |
+
 *`user_id` references `users`
 *`story_id` references `stories`  
 
@@ -40,6 +42,7 @@
 | id              | integer       | not null, primary key          |
 | user_id         | integer       | not null, indexed, foreign key |
 | story_id        | integer       | not null, indexed, foreign key |
+
 *`user_id` references `users`
 *`story_id` references `stories`
 
@@ -51,5 +54,6 @@
 | body            | text          | not null                       |
 | user_id         | integer       | not null, indexed, foreign key |
 | story_id        | integer       | not null, indexed, foreign key |
+
 *`user_id` references `users`
 *`story_id` references `stories`
