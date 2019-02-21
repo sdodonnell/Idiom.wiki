@@ -2,7 +2,7 @@
 
 ## `users`
 
-| `**column name**` | `**data type**` | `**details**`             |
+| **`column name`** | **`data type`** | **`details`**             |
 |-------------------|-----------------|---------------------------|
 | id                | integer         | not null, primary key     |
 | name              | string          | not null, indexed, unique |
@@ -13,7 +13,7 @@
 
 ## `stories`
 
-| `**column name**` | `**data type**` | `**details**`         |
+| **`column name`** | **`data type`** | **`details`**         |
 |-------------------|-----------------|-----------------------|
 | id                | integer         | not null, primary key |
 | title             | string          | not null              |
@@ -25,7 +25,7 @@
 
 ## `bookmarks`
 
-| `**column name**` | `**data type**` | `**details**`                  |
+| **`column name`** | **`data type`** | **`details`**                  |
 |-------------------|-----------------|--------------------------------|
 | id                | integer         | not null, primary key          |
 | user_id           | integer         | not null, indexed, foreign key |
@@ -37,7 +37,7 @@
 
 ## `likes`
 
-| `**column name**` | `**data type**` | `**details**`                  |
+| **`column name`** | **`data type`** | **`details`**                  |
 |-------------------|-----------------|--------------------------------|
 | id                | integer         | not null, primary key          |
 | user_id           | integer         | not null, indexed, foreign key |
@@ -48,7 +48,7 @@
 
 ## `comments`
 
-| `**column name**` | `**data type**` | `**details**`                  |
+| **`column name`** | **`data type`** | **`details`**                  |
 |-------------------|-----------------|--------------------------------|
 | id                | integer         | not null, primary key          |
 | body              | text            | not null                       |
@@ -60,7 +60,7 @@
 
 ## `user_follows`
 
-| `**column name**` | `**data type**` | `**details**`                  |
+| **`column name`** | **`data type`** | **`details`**                  |
 |-------------------|-----------------|--------------------------------|
 | id                | integer         | not null, primary key          |
 | follower_id       | integer         | not null, indexed, foreign key |
