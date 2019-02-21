@@ -1,5 +1,5 @@
 
-`users`
+# `users`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -10,7 +10,7 @@
 | session_token   | string        | not null              |
 
 
-`stories`
+# `stories`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -21,7 +21,7 @@
 | user_id         | integer       | not null, foreign key |
   
 
-`comments`
+# `comments`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -30,7 +30,7 @@
 | story_id        | integer       | not null              |
 
 
-`likes`
+# `likes`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
@@ -39,7 +39,7 @@
 | story_id        | integer       | not null, foreign key |
 
 
-`bookmarks`
+# `bookmarks`
 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
