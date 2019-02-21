@@ -2,13 +2,13 @@
 
 ## `users`
 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| id              | integer       | not null, primary key |
-| name            | string        | not null              |
-| email           | string        | not null              |
-| password_digest | string        | not null              |
-| session_token   | string        | not null              |
+| **column name** | **data type** | **details**               |
+|-----------------|---------------|---------------------------|
+| id              | integer       | not null, primary key     |
+| name            | string        | not null, indexed, unique |
+| email           | string        | not null, indexed, unique |
+| password_digest | string        | not null                  |
+| session_token   | string        | not null, indexed, unique |
 
 
 ## `stories`
@@ -20,31 +20,36 @@
 | body            | text          | not null              |
 | topic           | string        |                       |
 | user_id         | integer       | not null, foreign key |
-  
+*`user_id` references `users`  
 
 ## `comments`
 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| id              | integer       | not null, primary key |
-| user_id         | integer       | not null              |
-| story_id        | integer       | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| user_id         | integer       | not null, indexed, foreign key |
+| story_id        | integer       | not null, indexed, foreign key |
+*`user_id` references `users`
+*`story_id` references `stories`  
 
 
 ## `likes`
 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| id              | integer       | not null, primary key |
-| user_id         | integer       | not null, foreign key |
-| story_id        | integer       | not null, foreign key |
-
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| user_id         | integer       | not null, indexed, foreign key |
+| story_id        | integer       | not null, indexed, foreign key |
+*`user_id` references `users`
+*`story_id` references `stories`
 
 ## `bookmarks`
 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| id              | integer       | not null, primary key |
-| body            | text          | not null              |
-| user_id         | integer       | not null, foreign key |
-| story_id        | integer       | not null, foreign key |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| id              | integer       | not null, primary key          |
+| body            | text          | not null                       |
+| user_id         | integer       | not null, indexed, foreign key |
+| story_id        | integer       | not null, indexed, foreign key |
+*`user_id` references `users`
+*`story_id` references `stories`
