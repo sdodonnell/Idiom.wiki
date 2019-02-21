@@ -21,7 +21,7 @@
 | topic           | string        |                       |
 | user_id         | integer       | not null, foreign key |
 
-*`user_id` references `users`  
+* `user_id` references `users`  
 
 ## `comments`
 
@@ -31,8 +31,8 @@
 | user_id         | integer       | not null, indexed, foreign key |
 | story_id        | integer       | not null, indexed, foreign key |
 
-*`user_id` references `users`
-*`story_id` references `stories`  
+* `user_id` references `users`
+* `story_id` references `stories`  
 
 
 ## `likes`
@@ -43,8 +43,8 @@
 | user_id         | integer       | not null, indexed, foreign key |
 | story_id        | integer       | not null, indexed, foreign key |
 
-*`user_id` references `users`
-*`story_id` references `stories`
+* `user_id` references `users`
+* `story_id` references `stories`
 
 ## `bookmarks`
 
@@ -55,5 +55,5 @@
 | user_id         | integer       | not null, indexed, foreign key |
 | story_id        | integer       | not null, indexed, foreign key |
 
-*`user_id` references `users`
-*`story_id` references `stories`
+* `user_id` references `users`
+* `story_id` references `stories`
