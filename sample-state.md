@@ -7,27 +7,38 @@
           4: {
             id: 4,
             name: "Michel de Montaigne",
-          },
-          20: {
-            id: 20,
-            name: "Mark Twain",
-          },
-          35: {
-            id: 35,
-            name: "Virginia Woolf"
+
           }
       },
       stories: {
-          1: {
-            id: 1,
-            title: "On Cannibals",
+          10: {
+            id: 10,
+            title: "Of Cannibals",
+            body: "When King Pyrrhus invaded Italy..."
             authorId: 4,
-            likerIds: [20]
           }
       },
-      bookmarks: {?},
-      likes: {?},
-      comments: {?},
+      bookmarks: {
+          15: {
+            id: 15,
+            userId: 8,
+            storyId: 10
+          }
+      },
+      likes: {
+          1: {
+            id: 1,
+            userIds: 
+          }
+      },
+      comments: {
+          1: {
+            id: 1,
+            body: "This essay reminds me of..."
+            userId: 5,
+            storyId: 10
+          }
+      },
       userFollows: {
           1: {
             id: 1,
@@ -36,11 +47,12 @@
       }
     },
     ui: {
-        loading: true/false
+        loading: true/false,
+        modal: ---,
     },
     errors: {
-        userErrors: [],
-        storyErrors: [],
+        userErrors: [---],
+        storyErrors: [---],
     },
     session: {
         currentUserId: 4
