@@ -23,7 +23,7 @@
 
 * `user_id` references `users`  
 
-## `comments`
+## `bookmarks`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
@@ -46,7 +46,7 @@
 * `user_id` references `users`
 * `story_id` references `stories`
 
-## `bookmarks`
+## `comments`
 
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
