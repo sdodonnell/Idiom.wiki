@@ -1,20 +1,17 @@
-Idiom is a ...
+Idiom, a clone of Medium, is a web application that allows users to write and publish stories that can be viewed and liked by other users.
 
 ### 1. New account creation, login, and guest/demo login
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use certain features without logging in (creating chirps & likes)
-### 2. Hosting on Heroku
-### 3. Production README
-### 4. Chirps
-Logged in users can create chirps
-Users can view a list chirps
-Logged in users can edit existing chirps
+### 2. Stories
+Users can view stories published by authors
+### 3. Comments
+Logged in users can write comments on stories
+### 4. Follows and feed
+Users have a private dashboard of stories from users they follow
+Users have a public profile of their own stories
 ### 5. Likes
-Logged in users can 'like' chirps
-The like count is displayed for each chirp
-### 6. Dashboard and Profile
-Users have a private dashboard of other user's chirps
-Users have a public profile of their own chirps
-### 7. Search Users
-Users can search for other users through text to see that user's profile
+Users can like stories and comments
+### 6. Hosting on Heroku
+### 7. Production README
