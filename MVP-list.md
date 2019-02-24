@@ -1,3 +1,5 @@
+Idiom is a ...
+
 ### 1. New account creation, login, and guest/demo login
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
