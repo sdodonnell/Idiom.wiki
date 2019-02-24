@@ -4,8 +4,8 @@ Welcome to the Idiom wiki!
 
 [Idiom live link goes here!]
 
-* MVP List
-* Schema
-* Sample State
-* Frontend Routes and Components
-* Backend Routes
+* [MVP List](https://github.com/Lycinus/Idiom/wiki/MVP-list)
+* [Schema](https://github.com/Lycinus/Idiom/wiki/Schema)
+* [Sample State](https://github.com/Lycinus/Idiom/wiki/Sample-state)
+* [Frontend Routes and Components](https://github.com/Lycinus/Idiom/wiki/Frontend-routes-and-components)
+* [Backend Routes](https://github.com/Lycinus/Idiom/wiki/Backend-routes)
