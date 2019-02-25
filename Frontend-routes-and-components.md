@@ -26,7 +26,7 @@ The following routes, defined in App, will render components between NavBar and 
   * `UserProfile`
      * `StoryIndex`
         * `StoryIndexItem`
-* `/users/:userId/:storyId
+* `/users/:userId/:storyId`
   * `StoryForm`
 * `/stories/new`
   * `StoryForm`
