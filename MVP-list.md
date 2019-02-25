@@ -7,8 +7,10 @@ Idiom, a clone of Medium, is a web application that allows users to write and pu
 * Users can't use certain features without logging in (creating chirps & likes)
 ### 3. Stories (2/28/2019, 2 days)
 * Users can view stories published by authors
+* All stories are publicly viewable 
 ### 4. Comments (3/2/2019, 1 day)
 * Logged in users can write comments on stories
+* Logged in users can edit or delete their own comments
 ### 5. Follows and feed (3/3/2019, 2 days)
 * Users have a private dashboard of stories from users they follow
 * Users have a public profile of their own stories
