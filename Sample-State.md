@@ -28,7 +28,8 @@
       likes: {
           1: {
             id: 1,
-            userIds: 
+            userId: 4,
+            storyId: 10
           }
       },
       comments: {
