@@ -18,7 +18,6 @@
 * `DELETE /api/stories/:id` - deletes story
 
 ### **`comments`**
-* `GET /api/comments` - returns relevant comments (filtered by params)
 * `POST /api/comments` - adds new comment
 * `PATCH /api/comments/:id` - edits comment
 * `DELETE /api/comments` - deletes comment
