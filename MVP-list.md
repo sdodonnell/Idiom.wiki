@@ -4,7 +4,7 @@ Idiom, a clone of Medium, is a web application that allows users to write and pu
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating chirps & likes)
-### 2. Hosting on Heroku (2/25/2019)
+### 2. Hosting on Heroku (2/27/2019)
 ### 3. Stories (CRUD) (2/28/2019, 2 days)
 * Users can create stories
 * Users can edit or delete their own stories
