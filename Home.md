@@ -2,7 +2,7 @@ Welcome to the Idiom wiki!
 
 # Idiom Design Documents
 
-Live: https://idiom-fullstack.herokuapp.com/
+[Idiom Live](https://idiom-fullstack.herokuapp.com/)
 
 * [MVP List](https://github.com/Lycinus/Idiom/wiki/MVP-list)
 * [Schema](https://github.com/Lycinus/Idiom/wiki/Schema)
