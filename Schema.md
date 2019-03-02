@@ -67,3 +67,13 @@
 | followed_id       | integer         | not null, indexed, foreign key |
 
 * `follower_id` and `followed_id` reference `users`  
+
+## `tags`
+
+| **`column name`** | **`data type`** | **`details`**                  |
+|-------------------|-----------------|--------------------------------|
+| id                | integer         | not null, primary key          |
+| name              | string          | not null                       |
+| story_id          | integer         | not null, foreign key          |
+
+* `story_id` reference `stories`  
