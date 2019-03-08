@@ -26,7 +26,7 @@ Idiom, a clone of Medium, is a web application that allows users to write and pu
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 ### 6. Likes (3/7/2019, 1 day)
-* Users can like stories and comments
+* Users can like stories
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
